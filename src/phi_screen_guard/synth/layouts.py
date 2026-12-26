@@ -53,7 +53,7 @@ BODIES = {
 {{ field("First name", p.first_name) }}{{ field("Last name", p.last_name) }}{{ field("Date of birth", p.dob) }}{{ field("Sex", w.pick(["Female","Male"])) }}
 {% for k, v in w.pick([("SSN", p.ssn), ("Mobile", p.phone), ("Email", p.email), ("Street", p.street), ("City", p.city), ("Insurance ID", p.member_id),
 ("Preferred language", w.pick(["English","Spanish"])), ("Guarantor", q.name), ("Guarantor phone", q.phone), ("Referring provider", w.provider()),
-("Pharmacy", w.pick(["Main St Pharmacy","CarePlus Pharmacy"])), ("Clinic phone", w.clinic_phone())], 10) %}{{ field(k, v) }}{% endfor %}</div>
+("Pharmacy", w.pick(["Main St Pharmacy","Example Pharmacy"])), ("Clinic phone", w.clinic_phone())], 10) %}{{ field(k, v) }}{% endfor %}</div>
 <div class="row">{{ btn("Cancel") }}{{ btn("Save", True) }}<small>Form rev. 0{{ w.num(1,9) }}/2024</small></div>""",
     "inbox": """
 <div class="cols" style="grid-template-columns:1fr 2fr"><div class="panel">{% for x in w.people(w.num(5, 8)) %}<div class="li"><b>{{ x.name }}</b>

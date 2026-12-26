@@ -80,6 +80,9 @@ lines that can be split or joined, so it does not say much about what stays read
 Version 1 trained on eight fixed layouts and learned where identifiers usually sit instead of what they look like. Version 2
 added 6,000 screens built from random blocks, where any place can hold a patient name, a drug or a price.
 
+The clinic names in the generator and the demo were changed after these measurements, to plainly invented ones. The model
+and the settings are the same, and the numbers were not measured again.
+
 All numbers: [version 4](docs/results.json), [version 3](docs/results-v3.json), [version 2](docs/results-v2.json), [version 1](docs/results-v1.json).
 
 ## What counts as an identifier
@@ -105,6 +108,9 @@ shot = safe_screenshot(page, Guard())  # `page` is a Playwright page
 
 Masks are solid, because a blur can be undone. Coordinates stay the same, so the agent can click on what it sees. If the
 check fails, the API and the adapter return an error and no image.
+
+The guard makes no network calls. ONNX Runtime sends usage events to Microsoft by default, so this package turns that off.
+If your program imports `onnxruntime` before this package, set `ORT_DISABLE_TELEMETRY=1` yourself.
 
 The demo in `web/` runs the model in the browser. Its security policy blocks requests to other sites.
 

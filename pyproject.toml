@@ -1,0 +1,40 @@
+[project]
+name = "phi-screen-guard"
+version = "0.1.0"
+description = "Finds and masks patient identifiers in screenshots, on the device, before an AI agent sees them."
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "MIT"
+dependencies = [
+  "numpy>=2",
+  "pillow>=11",
+  "onnxruntime>=1.20",
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "python-multipart>=0.0.12",
+]
+
+[project.scripts]
+phi-guard = "phi_screen_guard.cli:main"
+
+[dependency-groups]
+synth = ["faker>=30", "jinja2>=3.1", "playwright>=1.48"]
+train = ["torch>=2.6", "torchvision>=0.21", "transformers>=4.52", "scipy>=1.14", "onnx>=1.17", "onnxscript>=0.2"]
+baseline = ["rapidocr>=3", "presidio-analyzer>=2.2", "en-core-web-lg"]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.8"]
+
+[tool.uv.sources]
+en-core-web-lg = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl" }
+
+[tool.uv]
+default-groups = ["dev", "synth"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 110
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

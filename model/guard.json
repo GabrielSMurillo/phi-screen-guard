@@ -1,0 +1,6 @@
+{
+  "threshold": 0.00145,
+  "alpha": 0.0065,
+  "propose": 0.05,
+  "calibration_screens": 1300
+}

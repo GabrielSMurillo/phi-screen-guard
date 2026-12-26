@@ -1,0 +1,228 @@
+{
+  "threshold": 0.00145,
+  "test_seen": {
+    "guard": {
+      "screens": 400,
+      "identifiers": 8150,
+      "identifiers_hidden": 0.9997546012269939,
+      "screens_with_a_leak": 0.005,
+      "other_text_hidden": 0.04849459894277178,
+      "buttons_hidden": 0.027610008628127698,
+      "leaks_by_label": {
+        "NAME": 2
+      },
+      "map50": 0.6778564109146978
+    },
+    "same_screens": {
+      "guard": {
+        "screens": 100,
+        "identifiers": 2062,
+        "identifiers_hidden": 0.9995150339476236,
+        "screens_with_a_leak": 0.01,
+        "other_text_hidden": 0.042132216014897576,
+        "buttons_hidden": 0.024390243902439025,
+        "leaks_by_label": {
+          "NAME": 1
+        },
+        "seconds_per_screen": 0.232042020800003
+      },
+      "ocr_presidio": {
+        "screens": 100,
+        "identifiers": 2062,
+        "identifiers_hidden": 0.8113482056256062,
+        "screens_with_a_leak": 0.96,
+        "other_text_hidden": 0.159683426443203,
+        "buttons_hidden": 0.041811846689895474,
+        "leaks_by_label": {
+          "ADDRESS": 109,
+          "CONTACT": 48,
+          "DATE": 66,
+          "ID": 31,
+          "NAME": 135
+        },
+        "seconds_per_screen": 1.5588969789999965
+      }
+    }
+  },
+  "test_unseen": {
+    "guard": {
+      "screens": 400,
+      "identifiers": 9886,
+      "identifiers_hidden": 0.9973700182075662,
+      "screens_with_a_leak": 0.055,
+      "other_text_hidden": 0.10863277338969853,
+      "buttons_hidden": 0.031174089068825912,
+      "leaks_by_label": {
+        "ADDRESS": 11,
+        "CONTACT": 2,
+        "ID": 4,
+        "NAME": 9
+      },
+      "map50": 0.5962339936388832
+    },
+    "same_screens": {
+      "guard": {
+        "screens": 100,
+        "identifiers": 2526,
+        "identifiers_hidden": 0.9972288202692003,
+        "screens_with_a_leak": 0.07,
+        "other_text_hidden": 0.11667030806204938,
+        "buttons_hidden": 0.027070063694267517,
+        "leaks_by_label": {
+          "ADDRESS": 2,
+          "NAME": 5
+        },
+        "seconds_per_screen": 0.29526330420000024
+      },
+      "ocr_presidio": {
+        "screens": 100,
+        "identifiers": 2526,
+        "identifiers_hidden": 0.7636579572446556,
+        "screens_with_a_leak": 0.89,
+        "other_text_hidden": 0.2582477605418396,
+        "buttons_hidden": 0.0015923566878980893,
+        "leaks_by_label": {
+          "ADDRESS": 377,
+          "CONTACT": 86,
+          "DATE": 26,
+          "ID": 12,
+          "NAME": 96
+        },
+        "seconds_per_screen": 1.5389722084999562
+      }
+    }
+  },
+  "test_final": {
+    "guard": {
+      "screens": 420,
+      "identifiers": 6355,
+      "identifiers_hidden": 0.9987411487018096,
+      "screens_with_a_leak": 0.01904761904761905,
+      "other_text_hidden": 0.24224343675417662,
+      "buttons_hidden": 0.275609756097561,
+      "leaks_by_label": {
+        "NAME": 8
+      },
+      "map50": 0.6200525657917033
+    },
+    "same_screens": {
+      "guard": {
+        "screens": 100,
+        "identifiers": 1499,
+        "identifiers_hidden": 0.9973315543695798,
+        "screens_with_a_leak": 0.04,
+        "other_text_hidden": 0.23452659752425561,
+        "buttons_hidden": 0.2755102040816326,
+        "leaks_by_label": {
+          "NAME": 4
+        },
+        "seconds_per_screen": 0.20135079789999963
+      },
+      "ocr_presidio": {
+        "screens": 100,
+        "identifiers": 1499,
+        "identifiers_hidden": 0.8612408272181454,
+        "screens_with_a_leak": 0.91,
+        "other_text_hidden": 0.1522248243559719,
+        "buttons_hidden": 0.0,
+        "leaks_by_label": {
+          "ADDRESS": 62,
+          "CONTACT": 40,
+          "DATE": 34,
+          "ID": 3,
+          "NAME": 69
+        },
+        "seconds_per_screen": 1.2592560625000715
+      }
+    }
+  },
+  "test_reserved": {
+    "guard": {
+      "screens": 400,
+      "identifiers": 4922,
+      "identifiers_hidden": 0.9969524583502641,
+      "screens_with_a_leak": 0.0375,
+      "other_text_hidden": 0.2758753961505759,
+      "buttons_hidden": 0.11383928571428571,
+      "leaks_by_label": {
+        "DATE": 1,
+        "NAME": 14
+      },
+      "map50": 0.3992590545535504
+    },
+    "same_screens": {
+      "guard": {
+        "screens": 100,
+        "identifiers": 1254,
+        "identifiers_hidden": 0.9960127591706539,
+        "screens_with_a_leak": 0.05,
+        "other_text_hidden": 0.2740991684631968,
+        "buttons_hidden": 0.12556053811659193,
+        "leaks_by_label": {
+          "NAME": 5
+        },
+        "seconds_per_screen": 0.19878263749999406
+      },
+      "ocr_presidio": {
+        "screens": 100,
+        "identifiers": 1254,
+        "identifiers_hidden": 0.7982456140350878,
+        "screens_with_a_leak": 0.88,
+        "other_text_hidden": 0.1866338158299969,
+        "buttons_hidden": 0.11210762331838565,
+        "leaks_by_label": {
+          "ADDRESS": 99,
+          "CONTACT": 19,
+          "DATE": 69,
+          "ID": 2,
+          "NAME": 64
+        },
+        "seconds_per_screen": 1.0331328544999678
+      }
+    }
+  },
+  "test_reserved_2": {
+    "guard": {
+      "screens": 400,
+      "identifiers": 4027,
+      "identifiers_hidden": 0.9967717904147008,
+      "screens_with_a_leak": 0.03,
+      "other_text_hidden": 0.12049902883609742,
+      "buttons_hidden": 0.036153846153846154,
+      "leaks_by_label": {
+        "DATE": 2,
+        "NAME": 11
+      },
+      "map50": 0.46277174833507334
+    },
+    "same_screens": {
+      "guard": {
+        "screens": 100,
+        "identifiers": 981,
+        "identifiers_hidden": 0.9979612640163099,
+        "screens_with_a_leak": 0.02,
+        "other_text_hidden": 0.10853404698186143,
+        "buttons_hidden": 0.024615384615384615,
+        "leaks_by_label": {
+          "NAME": 2
+        },
+        "seconds_per_screen": 0.2037672104500075
+      },
+      "ocr_presidio": {
+        "screens": 100,
+        "identifiers": 981,
+        "identifiers_hidden": 0.7573904179408767,
+        "screens_with_a_leak": 0.59,
+        "other_text_hidden": 0.18584597085935176,
+        "buttons_hidden": 0.0,
+        "leaks_by_label": {
+          "ADDRESS": 121,
+          "CONTACT": 19,
+          "DATE": 3,
+          "NAME": 95
+        },
+        "seconds_per_screen": 1.1845409579999568
+      }
+    }
+  }
+}

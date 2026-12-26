@@ -18,8 +18,9 @@ LABS = [("Hemoglobin A1c", "%", 5, 10), ("Creatinine", "mg/dL", 0.6, 2), ("Potas
         ("LDL cholesterol", "mg/dL", 60, 190), ("TSH", "mIU/L", 0.3, 6), ("Hemoglobin", "g/dL", 9, 17),
         ("Sodium", "mmol/L", 130, 148), ("Glucose", "mg/dL", 70, 260), ("ALT", "U/L", 10, 80)]
 VISITS = ["Follow-up", "New patient", "Annual exam", "Telehealth", "Lab review", "Vaccination", "Procedure"]
-CLINICS = ["Northside Clinic", "Lakeview Medical Group", "Harbor Family Health", "Summit Care Center",
-           "St. Mary Outpatient", "Johnson Memorial", "Franklin Pediatrics"]
+# Plainly invented, so that no screen looks like one from a real clinic.
+CLINICS = ["Example Clinic", "Sample Medical Group", "Demo Family Health", "Fictional Care Center",
+           "Placeholder Outpatient", "Invented Memorial", "Imaginary Pediatrics"]
 
 
 def phi(label: str, text: str) -> Markup:

@@ -3,6 +3,8 @@
 AI agents that use a computer send screenshots to a model in the cloud. In a clinic, those screenshots show patients.
 This project finds patient identifiers in a screenshot and masks them on the device, before the picture is sent.
 
+**[Try the demo](https://gabrielsmurillo.github.io/phi-screen-guard/)**. It runs in your browser and downloads about 35 MB the first time.
+
 > **All data is synthetic.** Every patient, clinic and screen is invented. This is a research demo, not a compliance
 > tool: it misses some identifiers and hides some ordinary text. Do not use it with real records.
 
